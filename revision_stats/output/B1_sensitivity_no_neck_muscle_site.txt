@@ -1,0 +1,25 @@
+Excluding neck-as-muscle-site, M1 age+sex: n=148
+neck            0.0  1.0
+muscle tmj_any          
+0.0    0.0       57    0
+       1.0       21    2
+1.0    0.0        6    6
+       1.0       10   46
+   muscle   OR 53.90 (14.44-312.22) p 3.6e-12
+   tmj_any  OR 3.37 (0.99-12.01) p 0.052
+   age10    OR 1.91 (1.18-3.29) p 0.0074
+   male     OR 0.61 (0.18-2.17) p 0.44
+   ratio of ORs muscle/TMJ 16.00 (2.38-152.11) p 0.0037
+Excluding neck-as-muscle-site, M2 +documentation: n=148
+neck            0.0  1.0
+muscle tmj_any          
+0.0    0.0       57    0
+       1.0       21    2
+1.0    0.0        6    6
+       1.0       10   46
+   muscle   OR 32.91 (8.38-195.12) p 3.3e-08
+   tmj_any  OR 1.52 (0.35-6.25) p 0.57
+   age10    OR 1.72 (1.06-2.98) p 0.028
+   male     OR 0.87 (0.24-3.32) p 0.83
+   ndoc5    OR 2.70 (1.26-6.27) p 0.01
+   ratio of ORs muscle/TMJ 21.63 (2.88-238.59) p 0.0022

@@ -1,0 +1,25 @@
+,k2,k3,k4,k5,k6
+Airway obstruction,2,2,3,3,3
+appliance_history,2,3,4,5,5
+Average daily pain intensity,2,3,4,5,5
+current_appliance,2,3,4,5,5
+Diet score,2,3,4,5,5
+Disability rating,2,3,4,5,5
+Earache,2,3,4,5,5
+Headache frequency,2,3,4,5,6
+Headache intensity,2,3,4,5,5
+Hearing loss,2,3,4,4,4
+Jaw clicking,1,1,2,2,2
+Jaw crepitus,1,1,2,2,2
+Jaw function score,2,3,4,5,5
+joint_arthritis_location,1,1,1,1,1
+Muscle pain score,2,3,4,4,4
+Muscle symptoms,2,3,4,5,5
+Neck pain,2,3,4,5,5
+pain_aggravating_factors,2,2,3,3,3
+physical_therapy_status,1,1,1,1,1
+Sleep apnea,1,1,2,2,2
+sleep_disorder_type,1,1,2,2,2
+Tinnitus,2,3,4,5,5
+TMJ pain rating,2,3,4,5,5
+Vertigo,2,3,4,5,5

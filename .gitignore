@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/
+# patient-level outputs of the note-text audit must never be committed
+notes_ear_mentions.csv

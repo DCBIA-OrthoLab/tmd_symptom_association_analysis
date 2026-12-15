@@ -1,0 +1,8 @@
+Feature,Expert documented %,Model documented %,Agreement on documented vs not %,n both documented,Value F1 (both documented),Strict F1 (blank = negative),"Strict F1, expert 2 vs expert 1 (n=49)"
+Neck pain,25,26,76,38,0.97,0.49,0.71
+Muscle symptoms,53,67,70,125,0.98,0.75,0.61
+TMJ pain (rating ≥1),76,76,88,196,0.99,0.93,0.96
+Tinnitus,69,70,91,180,0.99,0.91,0.97
+Vertigo,71,71,91,186,0.98,0.94,1.0
+Earache,71,71,90,183,0.97,0.91,0.98
+Hearing loss,44,44,94,113,0.9,0.83,1.0

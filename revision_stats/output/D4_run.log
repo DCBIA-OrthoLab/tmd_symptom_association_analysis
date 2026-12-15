@@ -1,0 +1,51 @@
+q_muscle 0% done
+q_muscle 5% done
+q_muscle 10% done
+q_muscle 15% done
+q_muscle 20% done
+q_muscle 25% done
+q_muscle 30% done
+q_muscle 35% done
+q_muscle 40% done
+q_muscle 45% done
+q_muscle 50% done
+q_muscle 55% done
+q_muscle 60% done
+q_muscle 65% done
+q_muscle 70% done
+q_muscle 75% done
+q_muscle 80% done
+q_muscle 85% done
+q_muscle 90% done
+q_muscle 95% done
+q_muscle 100% done
+==============================================================================
+D4  2-D TIPPING POINT: separate % with neck pain for undocumented patients with / without muscle symptoms
+==============================================================================
+  frame n = 807; undocumented with muscle symptoms 528, without 27; 50 imputations per cell, Rubin pooling; 441 cells
+  "like documented patients" point (q_muscle 86.9%, q_no_muscle 2.2%): muscle OR 176.6 (47.8-653.2), TMJ OR 1.74 (0.85-3.56), ratio 101.4 (20.4-504.8)
+  cells where muscle OR significantly > 1: 391/441; muscle OR significantly < 1: 0
+  cells where muscle/TMJ ratio significantly > 1: 351/441; significantly < 1: 0
+  tipping point per row: highest % among undocumented WITHOUT muscle symptoms at which the muscle OR is still significantly > 1 (and the ratio)
+   q_muscle |  muscle OR sig. up to q_no_muscle |  ratio sig. up to q_no_muscle
+         0% |                               15% |                            5%
+         5% |                               35% |                           15%
+        10% |                               50% |                           25%
+        15% |                               65% |                           35%
+        20% |                               85% |                           50%
+        25% |                              100% |                           55%
+        30% |                              100% |                           70%
+        35% |                              100% |                           95%
+        40% |                              100% |                          100%
+        45% |                              100% |                          100%
+        50% |                              100% |                          100%
+        55% |                              100% |                          100%
+        60% |                              100% |                          100%
+        65% |                              100% |                          100%
+        70% |                              100% |                          100%
+        75% |                              100% |                          100%
+        80% |                              100% |                          100%
+        85% |                              100% |                          100%
+        90% |                              100% |                          100%
+        95% |                              100% |                          100%
+       100% |                              100% |                          100%

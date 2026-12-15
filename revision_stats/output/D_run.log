@@ -1,0 +1,55 @@
+==============================================================================
+D  DOCUMENTATION BIAS: neck pain ~ muscle + TMJ pain + age + sex (Firth)
+==============================================================================
+  cohort 1323; documented: neck pain 365, muscle symptoms 903, TMJ pain 992; all three 257
+
+ D0  How often is neck pain documented?
+     muscle symptoms present        : neck pain documented  187/ 777 ( 24.1%)  -> present 161, absent 26
+     muscle symptoms absent         : neck pain documented   96/ 126 ( 76.2%)  -> present 2, absent 94
+     muscle symptoms not documented : neck pain documented   82/ 420 ( 19.5%)  -> present 11, absent 71
+     TMJ pain present        : neck pain documented  194/ 729 ( 26.6%)  -> present 134, absent 60
+     TMJ pain absent         : neck pain documented  122/ 263 ( 46.4%)  -> present 20, absent 102
+     TMJ pain not documented : neck pain documented   49/ 331 ( 14.8%)  -> present 20, absent 29
+   model of P(neck pain documented), patients with muscle + TMJ + age + sex known (n = 807, neck documented 252):
+     muscle        OR 0.06 (0.03-0.11)          p <0.0001
+     tmj_any       OR 0.75 (0.45-1.26)          p 0.2669
+     age10         OR 1.09 (0.96-1.24)          p 0.1797
+     male          OR 0.71 (0.44-1.12)          p 0.1470
+     ndoc_other5   OR 1.32 (1.02-1.71)          p 0.0359
+
+ Reference = B1 primary model (complete cases)
+     complete cases: neck pain with muscle symptoms 139/160 (86.9%) vs without 2/92 (2.2%); with TMJ pain 125/161 (77.6%) vs without 16/91 (17.6%)
+
+  B1 complete cases (reference)  (n = 252, neck pain present 141)
+     muscle      OR 140.10 (39.53-784.36)     p <0.0001
+     tmj_any     OR 3.72 (1.38-10.10)         p 0.0100
+     age10       OR 1.82 (1.22-2.85)          p 0.0031
+     male        OR 0.67 (0.23-2.05)          p 0.4692
+     ratio of ORs muscle/TMJ 37.7 (95% CI 7.3-289.4), p <0.0001
+
+ D1  Bounding: "not documented" treated as "absent"
+     D1a: neck pain with muscle symptoms 139/688 (20.2%) vs without 2/119 (1.7%); with TMJ pain 125/622 (20.1%) vs without 16/185 (8.6%)
+
+  D1a undocumented neck pain = absent  (n = 807, neck pain present 141)
+     muscle      OR 8.32 (2.67-41.58)         p <0.0001
+     tmj_any     OR 1.18 (0.67-2.19)          p 0.5746
+     age10       OR 1.22 (1.07-1.41)          p 0.0042
+     male        OR 0.73 (0.40-1.25)          p 0.2552
+     ratio of ORs muscle/TMJ 7.0 (95% CI 1.6-41.9), p 0.0075
+     D1b: neck pain with muscle symptoms 157/757 (20.7%) vs without 13/354 (3.7%); with TMJ pain 131/710 (18.5%) vs without 39/401 (9.7%)
+
+  D1b undocumented neck, muscle and TMJ = absent  (n = 1111, neck pain present 170)
+     muscle      OR 5.58 (3.14-10.67)         p <0.0001
+     tmj_any     OR 1.04 (0.69-1.59)          p 0.8546
+     age10       OR 1.18 (1.04-1.34)          p 0.0087
+     male        OR 0.76 (0.46-1.22)          p 0.2660
+     ratio of ORs muscle/TMJ 5.4 (95% CI 2.4-12.5), p <0.0001
+
+ D2  Inverse probability of documentation weighting (stabilised weights, weighted Firth)
+     weights: n = 252, mean 1.01, median 1.09, range 0.35-2.57
+     (n = 252 documented, neck pain present 141; 2000 bootstrap resamples, documentation model refitted each time)
+     muscle      OR 105.01 (43.94-836.91)
+     tmj_any     OR 3.38 (1.03-13.34)
+     age10       OR 1.90 (1.21-3.59)
+     male        OR 0.77 (0.19-4.11)
+     ratio of ORs muscle/TMJ 31.1 (95% CI 7.8-413.0); resamples with ratio <= 1: 0/2000

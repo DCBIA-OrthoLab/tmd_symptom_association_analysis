@@ -1,0 +1,46 @@
+feature,in 27 analysed,type,n both documented,precision,recall,F1,note
+airway_obstruction_present,True,binary,139,0.95,0.96,0.95,
+earache_present,True,binary,183,0.99,0.95,0.97,
+hearing_loss_present,True,binary,113,0.95,0.86,0.90,
+muscle_symptoms_present,True,binary,125,0.99,0.96,0.98,
+neck_pain_present,True,binary,38,1.00,0.95,0.97,
+sleep_apnea_diagnosed,True,binary,48,0.87,0.97,0.92,
+tinnitus_present,True,binary,180,1.00,0.97,0.99,
+vertigo_present,True,binary,187,1.00,0.97,0.98,
+appliance_history,True,categorical,144,0.82,0.88,0.85,exact full value: 0.67
+autoimmune_condition,True,categorical,10,0.50,0.64,0.56,exact full value: 0.70
+current_appliance,True,categorical,28,0.90,0.90,0.90,exact full value: 0.86
+headache_frequency,True,categorical,96,0.80,0.80,0.80,exact full value: 0.80
+jaw_clicking,True,categorical,88,0.86,0.95,0.90,exact full value: 0.70
+jaw_crepitus,True,categorical,37,0.98,0.90,0.94,exact full value: 0.81
+joint_arthritis_location,True,categorical,170,0.99,0.99,0.99,exact full value: 0.97
+muscle_pain_score,True,categorical,131,0.75,0.68,0.71,exact full value: 0.58
+onset_triggers,True,categorical,15,0.87,0.87,0.87,exact full value: 0.87
+pain_aggravating_factors,True,categorical,67,0.81,0.81,0.81,exact full value: 0.49
+pain_relieving_factors,True,categorical,8,0.62,0.62,0.62,exact full value: 0.62
+physical_therapy_status,True,categorical,34,0.90,0.97,0.93,exact full value: 0.88
+sleep_disorder_type,True,categorical,104,0.98,0.88,0.93,exact full value: 0.78
+average_daily_pain_intensity,True,numeric,151,0.97,0.97,0.97,within ±1: 0.99
+diet_score,True,numeric,186,0.98,0.98,0.98,within ±1: 0.98
+disability_rating,True,numeric,185,0.98,0.98,0.98,within ±1: 0.99
+headache_intensity,True,numeric,189,0.94,0.94,0.94,within ±1: 0.98
+jaw_function_score,True,numeric,188,0.98,0.98,0.98,within ±1: 0.99
+tmj_pain_rating,True,numeric,196,0.89,0.89,0.89,within ±1: 0.95
+adverse_reactions,False,categorical,33,0.61,0.75,0.67,exact full value: 0.36
+current_medications,False,categorical,167,0.91,0.87,0.89,exact full value: 0.74
+disc_displacement,False,categorical,154,0.85,0.87,0.86,exact full value: 0.69
+headache_location,False,categorical,142,0.94,0.93,0.94,exact full value: 0.85
+joint_pain_areas,False,categorical,125,0.81,0.80,0.80,exact full value: 0.50
+muscle_pain_location,False,categorical,142,0.93,0.94,0.94,exact full value: 0.76
+pain_onset_date,False,categorical,126,0.65,0.65,0.65,exact full value: 0.65
+previous_medications,False,categorical,1,1.00,1.00,1.00,exact full value: 1.00
+pain_duration,False,never documented by both,0,,,,
+pain_frequency,False,never documented by both,0,,,,
+maximum_opening,False,numeric,182,0.95,0.95,0.95,within ±1: 0.95
+maximum_opening_without_pain,False,numeric,86,0.98,0.98,0.98,within ±1: 0.98
+patient_age,False,numeric,215,0.98,0.98,0.98,within ±1: 0.99
+back_pain_present,False,presence only,9,,,,"not evaluable: only ""true"" is ever recorded"
+depression_present,False,presence only,10,,,,"not evaluable: only ""true"" is ever recorded"
+fibromyalgia_present,False,presence only,7,,,,"not evaluable: only ""true"" is ever recorded"
+jaw_locking,False,presence only,24,,,,"not evaluable: only ""true"" is ever recorded"
+migraine_history,False,presence only,11,,,,"not evaluable: only ""true"" is ever recorded"
